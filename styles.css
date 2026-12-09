@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700&display=swap');
+:root{--bg:#FDF8F0;--bg2:#FAF3E6;--choco:#4A2511;--naranja:#F59E0B}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--choco);font:16px/1.45 Nunito,sans-serif}
+h1,h2,h3{font-family:'Baloo 2',cursive;line-height:1.15;margin:20px 0 10px}
+header,main,footer{max-width:640px;margin:auto;padding:12px 16px}
+header{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.logo{width:150px;mix-blend-mode:multiply}
+button,.btn{font:700 15px Nunito,sans-serif;border:2px solid var(--choco);background:#fff;color:var(--choco);border-radius:999px;padding:9px 14px;cursor:pointer;text-decoration:none;display:inline-block;transition:transform .1s}
+button:active{transform:scale(.96)}button:disabled{opacity:.4;cursor:default}
+button.on{background:var(--choco);color:#fff}
+.cta{background:var(--naranja);border-color:var(--naranja);width:100%;font-size:17px;padding:14px}
+.hero{background:var(--choco);color:var(--bg);border-radius:28px;padding:8px 20px 16px;display:flex;align-items:center;justify-content:space-between}
+.hero b{font-size:72px}
+.card{background:var(--bg2);border-radius:18px;padding:14px;margin:10px 0}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin:6px 0}
+.size{width:100%;border-radius:18px;text-align:left;margin:6px 0;display:flex;justify-content:space-between;padding:18px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0}.chips button{white-space:nowrap}
+.flavors{display:grid;grid-template-columns:1fr 1fr;gap:8px}.flavors button{border-radius:14px}
+input,textarea,select{width:100%;font:inherit;padding:11px;border:2px solid #d9c7ae;border-radius:12px;margin:5px 0;background:#fff;color:inherit}
+input[type=checkbox]{width:22px;height:22px}
+.sticky{position:sticky;bottom:0;background:var(--bg);padding:10px 0}
+.warn{background:#fde8c4;border-radius:14px;padding:12px;margin:10px 0}
+.modal{position:fixed;inset:0;background:#4a2511cc;display:grid;place-items:center;padding:20px;z-index:9}
+.modal>div{background:var(--bg);border-radius:24px;padding:20px;width:100%;max-width:400px}
