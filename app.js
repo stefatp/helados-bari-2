@@ -1,4 +1,4 @@
-const SIZES={k1:['1 kg',5],k05:['1/2 kg',4],k025:['1/4 kg',3]};
+const SIZES={k1:['1 kg',4],k05:['1/2 kg',3],k025:['1/4 kg',3]};
 let S={b:null,view:'home',cart:[],cono:0,vaso:0,draft:null,edit:-1,cat:'Todos',q:'',mode:'',pay:'',exact:'',cash:'',calle:'',num:'',piso:''};
 try{Object.assign(S,JSON.parse(sessionStorage.getItem('bari2')))}catch{}
 const $=s=>document.querySelector(s);
